@@ -5,39 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇩 MD 01 - xiaohe
-  type: vmess
-  server: 158.173.196.79
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.196.82
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇩 MD 02 - xiaohe
-  type: vmess
-  server: 158.173.196.70
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇩 MD 03 - xiaohe
-  type: vmess
-  server: 158.173.196.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.196.72
-- name: 🇲🇩 MD 04 - xiaohe
   type: vmess
   server: 158.173.196.81
   port: 1270
@@ -48,16 +22,49 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇩 MD 03 - xiaohe
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  udp: true
+- name: 🇲🇩 MD 04 - xiaohe
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.196.72
 - name: 🇲🇩 MD 05 - xiaohe
+  type: vmess
+  server: 158.173.196.79
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇩 MD 06 - xiaohe
+  type: vmess
+  server: 158.173.196.70
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇩 MD 07 - xiaohe
   type: ss
   server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇩 MD 06 - xiaohe
-  type: ss
-  server: 158.173.196.82
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -73,6 +80,7 @@ proxy-groups:
   - 🇲🇩 MD 04 - xiaohe
   - 🇲🇩 MD 05 - xiaohe
   - 🇲🇩 MD 06 - xiaohe
+  - 🇲🇩 MD 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +92,6 @@ proxy-groups:
   - 🇲🇩 MD 04 - xiaohe
   - 🇲🇩 MD 05 - xiaohe
   - 🇲🇩 MD 06 - xiaohe
+  - 🇲🇩 MD 07 - xiaohe
 rules:
 - MATCH,PROXIES
